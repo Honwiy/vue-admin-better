@@ -239,6 +239,12 @@ export const asyncRoutes = [
         meta: { title: '图表', permissions: ['admin'] },
       },
       {
+        path: 'salesDashboard',
+        name: 'SalesDashboard',
+        component: () => import('@/views/vab/salesDashboard/index'),
+        meta: { title: '销售仪表盘', permissions: ['admin'] },
+      },
+      {
         path: 'tab',
         name: 'Tab',
         component: () => import('@/views/vab/tab/index'),
